@@ -180,7 +180,8 @@ requestRepository.deleteById(requestNo);                       // DELETE (나중
 - Redis (기본 포트 6379)
 
 ### 설정
-`src/main/resources/application.properties`는 비밀 값이 들어 있어 저장소에 포함하지 않습니다. 아래 형식으로 직접 만들어 주세요.
+`src/main/resources/application.properties`는 비밀 값이 들어 있어 저장소에 포함하지 않았습니다.
+아래 형식으로 직접 만들어야 합니다.
 
 ```properties
 server.port=8080
